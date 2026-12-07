@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:6C63FF&height=200&text=Najmul%20Hassan%20Jishan&fontSize=44&fontColor=ffffff&fontAlignY=42&desc=Full-Stack%20%26%20App%20Developer&descSize=18&descAlignY=65&animation=fadeIn" />
+<img width="100%" src="https://i.ibb.co.com/4wPPbXcx/F-Linked-In-4-1-final-1x-1.png" />
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=6C63FF&center=true&vCenter=true&width=650&lines=Full-Stack+%26+App+Developer+%F0%9F%9A%80;Web+%7C+Mobile+%7C+Backend;React+%7C+Next.js+%7C+Expo+%7C+Node.js;Turning+ideas+into+clean+code+%E2%9C%A8)](https://git.io/typing-svg)
 
