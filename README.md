@@ -14,7 +14,7 @@
 
 <br/><br/>
 
-<img alt="views" src="https://komarev.com/ghpvc/?username=J-sense&style=flat-square&color=6C63FF&label=PROFILE+VIEWS" />
+<!-- <img alt="views" src="https://komarev.com/ghpvc/?username=J-sense&style=flat-square&color=6C63FF&label=PROFILE+VIEWS" /> -->
 
 </div>
 
