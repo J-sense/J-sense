@@ -67,8 +67,8 @@ const jishan = {
     </td>
   </tr>
   <tr>
-    <td><b>Backend</b></td>
-    <td><img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,firebase&theme=dark" /></td>
+    <td><b>Backend & DB</b></td>
+    <td><img src="https://skillicons.dev/icons?i=nodejs,express,postgres,prisma,mongodb,firebase&theme=dark" /></td>
   </tr>
   <tr>
     <td><b>Tools</b></td>
@@ -97,10 +97,6 @@ const jishan = {
 
 <div align="center">
 
-<img width="100%" alt="contribution graph" src="https://github-readme-activity-graph.vercel.app/graph?username=J-sense&bg_color=0D1117&color=C9D1D9&line=6C63FF&point=FFFFFF&area=true&area_color=6C63FF&hide_border=true" />
-
-<br/>
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/J-sense/J-sense/output/github-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/J-sense/J-sense/output/github-snake.svg" />
@@ -113,17 +109,24 @@ const jishan = {
 
 ## `~/work`
 
-Selected projects, case studies and live demos are on my website:
-**[j-sense.me](https://j-sense.me/)**
-
-<!--
-  OPTIONAL: pinned repo cards. Replace REPO_NAME_1 / REPO_NAME_2 with real repo names, then remove this comment wrapper.
-
 <div align="center">
-  <a href="https://github.com/J-sense/REPO_NAME_1"><img src="https://github-readme-stats.vercel.app/api/pin/?username=J-sense&repo=REPO_NAME_1&bg_color=0D1117&title_color=6C63FF&text_color=C9D1D9&icon_color=6C63FF&hide_border=true&border_radius=12" /></a>
-  <a href="https://github.com/J-sense/REPO_NAME_2"><img src="https://github-readme-stats.vercel.app/api/pin/?username=J-sense&repo=REPO_NAME_2&bg_color=0D1117&title_color=6C63FF&text_color=C9D1D9&icon_color=6C63FF&hide_border=true&border_radius=12" /></a>
+
+<a href="https://www.j-sense.me/#projects">
+  <img width="100%" alt="Selected projects: KIN Tickets, VNET and RingMig" src="assets/work.svg" />
+</a>
+
+<sub>
+  <a href="https://kintickets.dk/">KIN Tickets ↗</a> ·
+  <a href="https://venetconsultation.netlify.app/">VNET ↗</a> ·
+  <a href="https://www.ring-mig.com/">RingMig ↗</a> ·
+  <a href="https://www.j-sense.me/#projects">all projects</a>
+</sub>
+
+<br/><br/>
+
+<sub>Currently a <b>Frontend Developer</b> at <b>Join Venture AI</b> since July 2025.</sub>
+
 </div>
--->
 
 <br/>
 
@@ -131,12 +134,16 @@ Selected projects, case studies and live demos are on my website:
 
 <div align="center">
 
-<img alt="status" src="https://img.shields.io/badge/STATUS-OPEN%20FOR%20FREELANCE-6C63FF?style=for-the-badge&labelColor=161B22" />
+<a href="mailto:jishan1873email@gmail.com">
+  <img width="720" alt="Contact terminal: email, LinkedIn, website, Instagram, Facebook. Status: open for freelance." src="assets/contact.svg" />
+</a>
 
-<br/><br/>
-
-Fastest way to reach me is **LinkedIn** or **email**. I usually reply within 24 hours.
-
-<img width="100%" alt="footer" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:6C63FF,100:0D1117" />
+<sub>
+  <a href="mailto:jishan1873email@gmail.com">email</a> ·
+  <a href="https://www.linkedin.com/in/najmul-hasan-jishan/">linkedin</a> ·
+  <a href="https://j-sense.me/">website</a> ·
+  <a href="https://www.instagram.com/allabout_jishan/">instagram</a> ·
+  <a href="https://www.facebook.com/mdnajmulhasan.jishan">facebook</a>
+</sub>
 
 </div>
